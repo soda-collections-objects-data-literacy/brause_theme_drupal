@@ -29,7 +29,7 @@
     flex-grow: 1; // Linie dehnt sich nach links und rechts
     height: 3px; // Höhe der Linie
     background-color: black; // Farbe der Linie
-    margin: 0 55px; // Abstand zur Dot (40px für mehr Platz)
+    margin: 0 3px; // Abstand zur Dot (40px für mehr Platz)
     z-index: 1; // Sicherstellen, dass die Linie über dem Punkt ist
   }
   
