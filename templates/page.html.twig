@@ -124,7 +124,7 @@ set footer_classes = ' ' ~
 
 </main>
 
-{% if page.footer_partner %}
+
 <footer role="contentinfo" class="mt-auto {{ footer_classes }}">
   <div class="{{ b5_top_container }}">
     <div class="footer-line">
@@ -132,11 +132,12 @@ set footer_classes = ' ' ~
       <div class="line"></div>
     </div>
   </div>
-  <div class="{{ b5_top_container }}">
-    {{ page.footer_partner }}
+  <div class="{{ b5_top_container }} region-footer-partner">
+    <img src="{{ base_path ~ directory }}/imgs/BMBF_Logo.jpg"></img>
+    <img src="{{ base_path ~ directory }}/imgs/EU_Logo.png"></img>
   </div>
 </footer>
-{% endif %}
+
 
 {% if page.footer %}
 <footer role="contentinfo" class="mt-auto {{ footer_classes }}">
