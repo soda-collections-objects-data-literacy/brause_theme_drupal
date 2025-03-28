@@ -78,6 +78,12 @@ set footer_classes = ' ' ~
       {% endif %}
     </div>
   </nav>
+  <div class="{{ b5_top_container }}">
+    <div class="footer-line">
+      <div class="dot"></div>
+      <div class="line"></div>
+    </div>
+  </div>
   {% endif %}
 
 </header>
@@ -95,6 +101,9 @@ set footer_classes = ' ' ~
 
 
   <div class="{{ b5_top_container }}">
+    {% if page.breadcrumb %}
+      {{ page.breadcrumb }}
+    {% endif %}
     <div class="row g-0">
       {% if page.sidebar_first %}
         <div class="order-2 order-lg-1 {{ sidebar_first_classes }}">
@@ -110,19 +119,19 @@ set footer_classes = ' ' ~
         </div>
       {% endif %}
     </div>
-    {% if page.breadcrumb %}
-      {{ page.breadcrumb }}
-    {% endif %}
+    
   </div>
 
 </main>
 
 {% if page.footer_partner %}
 <footer role="contentinfo" class="mt-auto {{ footer_classes }}">
-  <div class="footer-line">
-  <div class="dot"></div>
-  <div class="line"></div>
-</div>
+  <div class="{{ b5_top_container }}">
+    <div class="footer-line">
+      <div class="dot"></div>
+      <div class="line"></div>
+    </div>
+  </div>
   <div class="{{ b5_top_container }}">
     {{ page.footer_partner }}
   </div>
@@ -131,10 +140,12 @@ set footer_classes = ' ' ~
 
 {% if page.footer %}
 <footer role="contentinfo" class="mt-auto {{ footer_classes }}">
-  <div class="footer-line">
-  <div class="dot"></div>
-  <div class="line"></div>
-</div>
+  <div class="{{ b5_top_container }}">
+    <div class="footer-line">
+      <div class="dot"></div>
+      <div class="line"></div>
+    </div>
+  </div>
   <div class="{{ b5_top_container }}">
     {{ page.footer }}
   </div>

@@ -36,7 +36,7 @@
 .dot {
     width: 30px; // Durchmesser des Punkts
     height: 30px; // Durchmesser des Punkts
-    background-color: orange; // Farbe des Punkts
+    background-color: $soda-orange; // Farbe des Punkts
     border-radius: 50%; // Runde Form
     position: absolute; // Positioniert den Punkt
     left: 50%; // Zentriert den Punkt
