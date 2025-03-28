@@ -65,13 +65,13 @@
     text-decoration: underline; // Optional: Unterstreichung nur beim Hover
   }
 
-  .views-view-responsive-grid__item-wrapper {
+  .sodabox * .views-view-responsive-grid__item {
     position: relative; // Ermöglicht die Positionierung des Kreises relativ zum Wrapper
     display: inline-block;
     padding: 13px; // Optional: Anpassung an den gewünschten Abstand
   }
   
-  .views-view-responsive-grid__item {
+  .sodabox .views-view-responsive-grid__item-inner {
     border: 2px solid black;
     padding: 15px;
     border-radius: 0px;
@@ -81,7 +81,7 @@
     z-index: 1; // Der Rahmen bleibt über dem Kreis
   }
   
-  .views-view-responsive-grid__item-wrapper::before {
+  .sodabox * .views-view-responsive-grid__item::before {
     content: ""; 
     position: absolute;
     top: 5px; // Justiert die Position des Kreises, damit er genau auf der Ecke sitzt

@@ -12865,13 +12865,13 @@ code {
   text-decoration: underline;
 }
 
-.views-view-responsive-grid__item-wrapper {
+.sodabox * .views-view-responsive-grid__item {
   position: relative;
   display: inline-block;
   padding: 13px;
 }
 
-.views-view-responsive-grid__item {
+.sodabox .views-view-responsive-grid__item-inner {
   border: 2px solid black;
   padding: 15px;
   border-radius: 0px;
@@ -12881,7 +12881,7 @@ code {
   z-index: 1;
 }
 
-.views-view-responsive-grid__item-wrapper::before {
+.sodabox * .views-view-responsive-grid__item::before {
   content: "";
   position: absolute;
   top: 5px;

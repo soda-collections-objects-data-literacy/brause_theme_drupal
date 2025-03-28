@@ -11885,12 +11885,12 @@ a > .ck-content code {
 .ck-content .breadcrumb a:hover {
   text-decoration: underline;
 }
-.ck-content .views-view-responsive-grid__item-wrapper {
+.ck-content .sodabox * .views-view-responsive-grid__item {
   position: relative;
   display: inline-block;
   padding: 13px;
 }
-.ck-content .views-view-responsive-grid__item {
+.ck-content .sodabox .views-view-responsive-grid__item-inner {
   border: 2px solid black;
   padding: 15px;
   border-radius: 0px;
@@ -11899,7 +11899,7 @@ a > .ck-content code {
   position: relative;
   z-index: 1;
 }
-.ck-content .views-view-responsive-grid__item-wrapper::before {
+.ck-content .sodabox * .views-view-responsive-grid__item::before {
   content: "";
   position: absolute;
   top: 5px;
