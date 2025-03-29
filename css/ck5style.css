@@ -11928,5 +11928,8 @@ a > .ck-content code {
 .ck-content .navbar-nav .nav-link.is-active, .ck-content .navbar-nav .media-library-view--widget .view-header a.is-active, .ck-content .media-library-view--widget .view-header .navbar-nav a.is-active {
   font-weight: bold;
 }
+.ck-content body a {
+  text-decoration: none;
+}
 
 /*# sourceMappingURL=ck5style.css.map */

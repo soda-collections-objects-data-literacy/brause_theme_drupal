@@ -12916,4 +12916,8 @@ code {
   font-weight: bold;
 }
 
+body a {
+  text-decoration: none;
+}
+
 /*# sourceMappingURL=style.css.map */
