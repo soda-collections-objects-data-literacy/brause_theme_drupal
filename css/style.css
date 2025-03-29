@@ -12829,7 +12829,7 @@ code {
   flex-grow: 1;
   height: 3px;
   background-color: black;
-  margin: 0 55px;
+  margin: 0 3px;
   z-index: 1;
 }
 
@@ -12902,6 +12902,18 @@ code {
   width: auto;
   margin-left: auto;
   margin-right: auto;
+}
+
+.views-row {
+  margin-bottom: 0.7em;
+}
+
+.navbar-nav .nav-link.active, .navbar-nav .media-library-view--widget .view-header a.active, .media-library-view--widget .view-header .navbar-nav a.active, .navbar-nav .media-library-view--widget .view-header a.is-active, .media-library-view--widget .view-header .navbar-nav a.is-active {
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link.is-active, .navbar-nav .media-library-view--widget .view-header a.is-active, .media-library-view--widget .view-header .navbar-nav a.is-active {
+  font-weight: bold;
 }
 
 /*# sourceMappingURL=style.css.map */
