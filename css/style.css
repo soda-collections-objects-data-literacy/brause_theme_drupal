@@ -12904,6 +12904,29 @@ code {
   margin-right: auto;
 }
 
+.region-footer-partner span {
+  margin-top: 0.8em;
+  display: block;
+}
+
+.region-footer-partner .verbund-logo-section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.region-footer-partner .verbund-logo-section img {
+  height: 3em;
+  margin: 5px;
+}
+
+.region-footer .nav, .region-footer .media-library-view--widget .view-header, .media-library-view--widget .region-footer .view-header {
+  display: flex;
+  flex-direction: row;
+}
+
 .views-row {
   margin-bottom: 0.7em;
 }
