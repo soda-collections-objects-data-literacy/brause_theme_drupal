@@ -138,3 +138,25 @@
 body a {
   text-decoration:none;
 }
+
+.view-blog * .views-field.views-field-field-image{
+  float: right;
+}
+
+.soda-card::before {
+  content: ""; 
+  position: absolute;
+  top: -10px; // Justiert die Position des Kreises, damit er genau auf der Ecke sitzt
+  right: -10px; // Justiert die Position des Kreises, damit er genau auf der Ecke sitzt
+  width: 20px;
+  height: 20px;
+  background-color: $soda-orange;
+  border-radius: 50%;
+  z-index: -1; // Kreis hinter dem Rahmen
+}
+.card {
+  background-color: unset;
+  border: 2px solid black;
+  border-radius: 0px;
+  box-sizing: border-box;
+}

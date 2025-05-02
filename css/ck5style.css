@@ -11861,7 +11861,7 @@ a > .ck-content code {
 .ck-content .dot {
   width: 30px;
   height: 30px;
-  background-color: #e68500;
+  background-color: #ffa933;
   border-radius: 50%;
   position: absolute;
   left: 50%;
@@ -11906,7 +11906,7 @@ a > .ck-content code {
   right: 5px;
   width: 20px;
   height: 20px;
-  background-color: #e68500;
+  background-color: #ffa933;
   border-radius: 50%;
   z-index: 0;
 }
@@ -11949,6 +11949,26 @@ a > .ck-content code {
 }
 .ck-content body a {
   text-decoration: none;
+}
+.ck-content .view-blog * .views-field.views-field-field-image {
+  float: right;
+}
+.ck-content .soda-card::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 20px;
+  height: 20px;
+  background-color: #ffa933;
+  border-radius: 50%;
+  z-index: -1;
+}
+.ck-content .card, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity, .ck-content .media-library-selection .media-library-item.media-library-item--grid {
+  background-color: unset;
+  border: 2px solid black;
+  border-radius: 0px;
+  box-sizing: border-box;
 }
 
 /*# sourceMappingURL=ck5style.css.map */
