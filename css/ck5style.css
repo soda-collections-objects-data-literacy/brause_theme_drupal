@@ -11974,21 +11974,13 @@ a > .ck-content code {
   box-sizing: border-box;
 }
 .ck-content .field--name-field-externer-link, .ck-content .field--name-field-ressourcen-upload {
-  border: 2px solid black;
+  border: 2px solid #ffa933;
   border-radius: 0px;
-  border-style: dashed;
+  border-style: solid;
   box-sizing: border-box;
   margin-top: 20px;
-  background-color: #ffc981;
-  color: #262626;
+  background-color: unset;
   padding: 0.6em;
-}
-.ck-content .field--name-field-externer-link a, .ck-content .field--name-field-ressourcen-upload a {
-  text-decoration: underline;
-  color: #262626;
-}
-.ck-content .field--name-field-externer-link a:hover, .ck-content .field--name-field-ressourcen-upload a:hover {
-  color: #e68500;
 }
 
 /*# sourceMappingURL=ck5style.css.map */

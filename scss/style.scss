@@ -167,19 +167,13 @@ body a {
 }
 
 .field--name-field-externer-link, .field--name-field-ressourcen-upload {
-  border: 2px solid black;
+  border: 2px solid $soda-orange;
   border-radius: 0px;
-  border-style: dashed;
+  border-style: solid;
   box-sizing: border-box;
   margin-top: 20px;
-  background-color: $soda-orange-bright;
-  color: $soda-black;
+  background-color: unset;
+  
   padding: 0.6em;
 }
-.field--name-field-externer-link a, .field--name-field-ressourcen-upload a {
-  text-decoration: underline;
-  color: $soda-black;
-}
-.field--name-field-externer-link a:hover, .field--name-field-ressourcen-upload a:hover {
-  color: $soda-orange-dark;
-}
+
