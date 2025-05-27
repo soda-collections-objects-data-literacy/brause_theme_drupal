@@ -137,9 +137,14 @@
 
 body a {
   text-decoration:none;
+  // color: $soda-black;
 }
 
 .view-blog * .views-field.views-field-field-image{
+  float: right;
+}
+
+.view-blog * .soda-blog-list-preview-image{
   float: right;
 }
 
@@ -159,4 +164,22 @@ body a {
   border: 2px solid black;
   border-radius: 0px;
   box-sizing: border-box;
+}
+
+.field--name-field-externer-link, .field--name-field-ressourcen-upload {
+  border: 2px solid black;
+  border-radius: 0px;
+  border-style: dashed;
+  box-sizing: border-box;
+  margin-top: 20px;
+  background-color: $soda-orange-bright;
+  color: $soda-black;
+  padding: 0.6em;
+}
+.field--name-field-externer-link a, .field--name-field-ressourcen-upload a {
+  text-decoration: underline;
+  color: $soda-black;
+}
+.field--name-field-externer-link a:hover, .field--name-field-ressourcen-upload a:hover {
+  color: $soda-orange-dark;
 }

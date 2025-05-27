@@ -11953,6 +11953,9 @@ a > .ck-content code {
 .ck-content .view-blog * .views-field.views-field-field-image {
   float: right;
 }
+.ck-content .view-blog * .soda-blog-list-preview-image {
+  float: right;
+}
 .ck-content .soda-card::before {
   content: "";
   position: absolute;
@@ -11969,6 +11972,23 @@ a > .ck-content code {
   border: 2px solid black;
   border-radius: 0px;
   box-sizing: border-box;
+}
+.ck-content .field--name-field-externer-link, .ck-content .field--name-field-ressourcen-upload {
+  border: 2px solid black;
+  border-radius: 0px;
+  border-style: dashed;
+  box-sizing: border-box;
+  margin-top: 20px;
+  background-color: #ffc981;
+  color: #262626;
+  padding: 0.6em;
+}
+.ck-content .field--name-field-externer-link a, .ck-content .field--name-field-ressourcen-upload a {
+  text-decoration: underline;
+  color: #262626;
+}
+.ck-content .field--name-field-externer-link a:hover, .ck-content .field--name-field-ressourcen-upload a:hover {
+  color: #e68500;
 }
 
 /*# sourceMappingURL=ck5style.css.map */
