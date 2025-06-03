@@ -12975,19 +12975,18 @@ body a {
   border-radius: 0px;
   border-style: dashed;
   box-sizing: border-box;
-  margin-top: 20px;
-  background-color: #ffc981;
+  margin: 10px 0px;
+  background-color: #D1F3E5;
   color: #262626;
   padding: 0.6em;
 }
 
 .field--name-field-externer-link a, .field--name-field-ressourcen-upload a {
-  text-decoration: underline;
   color: #262626;
 }
 
 .field--name-field-externer-link a:hover, .field--name-field-ressourcen-upload a:hover {
-  color: #e68500;
+  text-decoration: underline;
 }
 
 /*# sourceMappingURL=style.css.map */

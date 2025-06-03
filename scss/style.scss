@@ -171,15 +171,14 @@ body a {
   border-radius: 0px;
   border-style: dashed;
   box-sizing: border-box;
-  margin-top: 20px;
-  background-color: $soda-orange-bright;
+  margin: 10px 0px;
+  background-color: $soda-mint;
   color: $soda-black;
   padding: 0.6em;
 }
 .field--name-field-externer-link a, .field--name-field-ressourcen-upload a {
-  text-decoration: underline;
   color: $soda-black;
 }
 .field--name-field-externer-link a:hover, .field--name-field-ressourcen-upload a:hover {
-  color: $soda-orange-dark;
+  text-decoration: underline;
 }
