@@ -12983,10 +12983,29 @@ body a {
 
 .field--name-field-externer-link a, .field--name-field-ressourcen-upload a {
   color: #262626;
+  text-decoration: underline;
 }
 
 .field--name-field-externer-link a:hover, .field--name-field-ressourcen-upload a:hover {
-  text-decoration: underline;
+  font-weight: bold;
+}
+
+.more-link {
+  text-align: unset;
+  margin-bottom: 30px;
+}
+
+.page-node-type-article main .container, .page-node-type-event main .container, .page-node-type-page:not(.path-frontpage) main .container {
+  max-width: 960px;
+  margin: auto;
+}
+
+figure.media.align-right {
+  margin: 10px 0px 10px 10px;
+}
+
+figure.media.align-left {
+  margin: 10px 10px 0px 10px;
 }
 
 /*# sourceMappingURL=style.css.map */

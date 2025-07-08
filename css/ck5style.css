@@ -11985,9 +11985,24 @@ a > .ck-content code {
 }
 .ck-content .field--name-field-externer-link a, .ck-content .field--name-field-ressourcen-upload a {
   color: #262626;
+  text-decoration: underline;
 }
 .ck-content .field--name-field-externer-link a:hover, .ck-content .field--name-field-ressourcen-upload a:hover {
-  text-decoration: underline;
+  font-weight: bold;
+}
+.ck-content .more-link {
+  text-align: unset;
+  margin-bottom: 30px;
+}
+.ck-content .page-node-type-article main .container, .ck-content .page-node-type-event main .container, .ck-content .page-node-type-page:not(.path-frontpage) main .container {
+  max-width: 960px;
+  margin: auto;
+}
+.ck-content figure.media.align-right {
+  margin: 10px 0px 10px 10px;
+}
+.ck-content figure.media.align-left {
+  margin: 10px 10px 0px 10px;
 }
 
 /*# sourceMappingURL=ck5style.css.map */
