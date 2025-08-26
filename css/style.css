@@ -12893,6 +12893,11 @@ code {
   z-index: 0;
 }
 
+.views-view-responsive-grid__item-inner h1, .views-view-responsive-grid__item-inner .h1, .views-view-responsive-grid__item-inner h2, .views-view-responsive-grid__item-inner .h2, .views-view-responsive-grid__item-inner h3, .views-view-responsive-grid__item-inner .h3 {
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
 .region-footer-partner {
   text-align: center;
 }
@@ -12984,6 +12989,8 @@ body a {
 .field--name-field-externer-link a, .field--name-field-ressourcen-upload a {
   color: #262626;
   text-decoration: underline;
+  word-break: break-all;
+  word-wrap: break-word;
 }
 
 .field--name-field-externer-link a:hover, .field--name-field-ressourcen-upload a:hover {
@@ -12995,17 +13002,53 @@ body a {
   margin-bottom: 30px;
 }
 
+.main .container {
+  max-width: 1140px;
+  margin: auto;
+}
+
 .page-node-type-article main .container, .page-node-type-event main .container, .page-node-type-page:not(.path-frontpage) main .container {
   max-width: 960px;
   margin: auto;
 }
 
 figure.media.align-right {
-  margin: 10px 0px 10px 10px;
+  margin: 10px 0px 20px 10px;
 }
 
 figure.media.align-left {
-  margin: 10px 10px 0px 10px;
+  margin: 10px 20px 0px 10px;
 }
+
+figcation {
+  font-size: small;
+}
+
+.block-views-blocknewsitems-bootstrap-list-block-1 {
+  margin-bottom: 1.7em;
+  padding: 1px;
+}
+
+.view-id-newsitems_bootstrap_list .card, .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity, .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .views-field-rendered-entity, .view-id-newsitems_bootstrap_list .media-library-selection .media-library-item.media-library-item--grid, .media-library-selection .view-id-newsitems_bootstrap_list .media-library-item.media-library-item--grid {
+  border-left-style: solid;
+  border-left-width: 2px;
+}
+
+.view-id-newsitems_bootstrap_list .card-group > .card + .card, .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .views-field-rendered-entity + .card, .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .views-field-rendered-entity + .card, .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .media-library-item.media-library-item--grid + .card, .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .media-library-item.media-library-item--grid + .card, .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .card + .views-field-rendered-entity, .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .card + .views-field-rendered-entity, .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .views-field-rendered-entity + .views-field-rendered-entity, .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .views-field-rendered-entity + .views-field-rendered-entity, .view-id-newsitems_bootstrap_list .media-library-selection .view-media-library .media-library-views-form .media-library-item--grid .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .media-library-selection .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .view-media-library .media-library-views-form .media-library-item--grid .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .card + .media-library-item.media-library-item--grid, .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .card + .media-library-item.media-library-item--grid, .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .media-library-selection .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .media-library-selection .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .media-library-selection .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .media-library-item.media-library-item--grid + .media-library-item.media-library-item--grid, .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .media-library-item.media-library-item--grid + .media-library-item.media-library-item--grid {
+  border: 2px solid;
+}
+
+.view-id-newsitems_bootstrap_list .card:last-child, .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity:last-child, .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .views-field-rendered-entity:last-child, .view-id-newsitems_bootstrap_list .media-library-selection .media-library-item.media-library-item--grid:last-child, .media-library-selection .view-id-newsitems_bootstrap_list .media-library-item.media-library-item--grid:last-child {
+  margin-left: 15px;
+}
+
+.view-id-newsitems_bootstrap_list .card:first-child, .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity:first-child, .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .views-field-rendered-entity:first-child, .view-id-newsitems_bootstrap_list .media-library-selection .media-library-item.media-library-item--grid:first-child, .media-library-selection .view-id-newsitems_bootstrap_list .media-library-item.media-library-item--grid:first-child {
+  margin-right: 15px;
+}
+
+/*.carousel .field--name-field-media-image .field__item {
+  width: 100%;
+  height: 300px;
+}*/
 
 /*# sourceMappingURL=style.css.map */

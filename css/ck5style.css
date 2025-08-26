@@ -23,6 +23,10 @@
   /* rtl:end:ignore */
   /* rtl:begin:remove */
   /* rtl:end:remove */
+  /*.carousel .field--name-field-media-image .field__item {
+    width: 100%;
+    height: 300px;
+  }*/
 }
 .ck-content :root,
 .ck-content [data-bs-theme=light] {
@@ -11910,6 +11914,10 @@ a > .ck-content code {
   border-radius: 50%;
   z-index: 0;
 }
+.ck-content .views-view-responsive-grid__item-inner h1, .ck-content .views-view-responsive-grid__item-inner .h1, .ck-content .views-view-responsive-grid__item-inner h2, .ck-content .views-view-responsive-grid__item-inner .h2, .ck-content .views-view-responsive-grid__item-inner h3, .ck-content .views-view-responsive-grid__item-inner .h3 {
+  word-break: break-word;
+  word-wrap: break-word;
+}
 .ck-content .region-footer-partner {
   text-align: center;
 }
@@ -11986,6 +11994,8 @@ a > .ck-content code {
 .ck-content .field--name-field-externer-link a, .ck-content .field--name-field-ressourcen-upload a {
   color: #262626;
   text-decoration: underline;
+  word-break: break-all;
+  word-wrap: break-word;
 }
 .ck-content .field--name-field-externer-link a:hover, .ck-content .field--name-field-ressourcen-upload a:hover {
   font-weight: bold;
@@ -11994,15 +12004,39 @@ a > .ck-content code {
   text-align: unset;
   margin-bottom: 30px;
 }
+.ck-content .main .container {
+  max-width: 1140px;
+  margin: auto;
+}
 .ck-content .page-node-type-article main .container, .ck-content .page-node-type-event main .container, .ck-content .page-node-type-page:not(.path-frontpage) main .container {
   max-width: 960px;
   margin: auto;
 }
 .ck-content figure.media.align-right {
-  margin: 10px 0px 10px 10px;
+  margin: 10px 0px 20px 10px;
 }
 .ck-content figure.media.align-left {
-  margin: 10px 10px 0px 10px;
+  margin: 10px 20px 0px 10px;
+}
+.ck-content figcation {
+  font-size: small;
+}
+.ck-content .block-views-blocknewsitems-bootstrap-list-block-1 {
+  margin-bottom: 1.7em;
+  padding: 1px;
+}
+.ck-content .view-id-newsitems_bootstrap_list .card, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .views-field-rendered-entity, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .media-library-item.media-library-item--grid, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .media-library-item.media-library-item--grid {
+  border-left-style: solid;
+  border-left-width: 2px;
+}
+.ck-content .view-id-newsitems_bootstrap_list .card-group > .card + .card, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .views-field-rendered-entity + .card, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .views-field-rendered-entity + .card, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .media-library-item.media-library-item--grid + .card, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .media-library-item.media-library-item--grid + .card, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .card + .views-field-rendered-entity, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .card + .views-field-rendered-entity, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .views-field-rendered-entity + .views-field-rendered-entity, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .views-field-rendered-entity + .views-field-rendered-entity, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .view-media-library .media-library-views-form .media-library-item--grid .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .card + .media-library-item.media-library-item--grid, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .card + .media-library-item.media-library-item--grid, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .media-library-selection .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .ck-content .media-library-selection .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .media-library-item.media-library-item--grid + .media-library-item.media-library-item--grid, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .media-library-item.media-library-item--grid + .media-library-item.media-library-item--grid {
+  border: 2px solid;
+}
+.ck-content .view-id-newsitems_bootstrap_list .card:last-child, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity:last-child, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .views-field-rendered-entity:last-child, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .media-library-item.media-library-item--grid:last-child, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .media-library-item.media-library-item--grid:last-child {
+  margin-left: 15px;
+}
+.ck-content .view-id-newsitems_bootstrap_list .card:first-child, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity:first-child, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .views-field-rendered-entity:first-child, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .media-library-item.media-library-item--grid:first-child, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .media-library-item.media-library-item--grid:first-child {
+  margin-right: 15px;
 }
 
 /*# sourceMappingURL=ck5style.css.map */
