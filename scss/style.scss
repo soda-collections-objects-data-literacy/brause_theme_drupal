@@ -224,13 +224,32 @@ figcation {
 }
 .view-id-newsitems_bootstrap_list .card-group > .card + .card{
   border: 2px solid;
+  margin-left: 7px;
+  margin-right: 7px;
 }
-.view-id-newsitems_bootstrap_list .card:last-child{
+
+@media (max-width: 575px) {
+  .soda-blog-list-preview-image, .soda-blog-list-preview-image img {
+    width: 100%;
+  }
+}
+@media (min-width: 576px) {
+  .soda-blog-list-preview-image {
+    width: 250px;
+  }
+}
+
+figcaption {
+  font-size: small;
+}
+
+
+/*.view-id-newsitems_bootstrap_list .card:last-child{
   margin-left: 15px;
 }
 .view-id-newsitems_bootstrap_list .card:first-child{
   margin-right: 15px;
-}
+}*/
 /*.carousel .field--name-field-media-image .field__item {
   width: 100%;
   height: 300px;

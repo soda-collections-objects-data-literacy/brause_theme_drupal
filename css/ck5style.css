@@ -23,6 +23,12 @@
   /* rtl:end:ignore */
   /* rtl:begin:remove */
   /* rtl:end:remove */
+  /*.view-id-newsitems_bootstrap_list .card:last-child{
+    margin-left: 15px;
+  }
+  .view-id-newsitems_bootstrap_list .card:first-child{
+    margin-right: 15px;
+  }*/
   /*.carousel .field--name-field-media-image .field__item {
     width: 100%;
     height: 300px;
@@ -12031,12 +12037,21 @@ a > .ck-content code {
 }
 .ck-content .view-id-newsitems_bootstrap_list .card-group > .card + .card, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .views-field-rendered-entity + .card, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .views-field-rendered-entity + .card, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .media-library-item.media-library-item--grid + .card, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .media-library-item.media-library-item--grid + .card, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .card + .views-field-rendered-entity, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .card + .views-field-rendered-entity, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .views-field-rendered-entity + .views-field-rendered-entity, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .views-field-rendered-entity + .views-field-rendered-entity, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .view-media-library .media-library-views-form .media-library-item--grid .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .media-library-item.media-library-item--grid + .views-field-rendered-entity, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .card + .media-library-item.media-library-item--grid, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .card + .media-library-item.media-library-item--grid, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .media-library-selection .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .ck-content .media-library-selection .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .card-group > .views-field-rendered-entity + .media-library-item.media-library-item--grid, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .card-group > .media-library-item.media-library-item--grid + .media-library-item.media-library-item--grid, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .card-group > .media-library-item.media-library-item--grid + .media-library-item.media-library-item--grid {
   border: 2px solid;
+  margin-left: 7px;
+  margin-right: 7px;
 }
-.ck-content .view-id-newsitems_bootstrap_list .card:last-child, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity:last-child, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .views-field-rendered-entity:last-child, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .media-library-item.media-library-item--grid:last-child, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .media-library-item.media-library-item--grid:last-child {
-  margin-left: 15px;
+@media (max-width: 575px) {
+  .ck-content .soda-blog-list-preview-image, .ck-content .soda-blog-list-preview-image img {
+    width: 100%;
+  }
 }
-.ck-content .view-id-newsitems_bootstrap_list .card:first-child, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity:first-child, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .views-field-rendered-entity:first-child, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .media-library-item.media-library-item--grid:first-child, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .media-library-item.media-library-item--grid:first-child {
-  margin-right: 15px;
+@media (min-width: 576px) {
+  .ck-content .soda-blog-list-preview-image {
+    width: 250px;
+  }
+}
+.ck-content figcaption {
+  font-size: small;
 }
 .ck-content .menu--e-r a.dropdown-toggle, .ck-content .menu--fdm a.dropdown-toggle, .ck-content .menu--dpf a.dropdown-toggle, .ck-content .menu--kur a.dropdown-toggle, .ck-content .menu--ml a.dropdown-toggle, .ck-content .menu--3d a.dropdown-toggle, .ck-content .menu--analyse a.dropdown-toggle {
   white-space: normal;
