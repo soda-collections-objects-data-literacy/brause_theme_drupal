@@ -12038,5 +12038,8 @@ a > .ck-content code {
 .ck-content .view-id-newsitems_bootstrap_list .card:first-child, .ck-content .view-id-newsitems_bootstrap_list .view-media-library .media-library-views-form .media-library-item--grid .views-field-rendered-entity:first-child, .ck-content .view-media-library .media-library-views-form .media-library-item--grid .view-id-newsitems_bootstrap_list .views-field-rendered-entity:first-child, .ck-content .view-id-newsitems_bootstrap_list .media-library-selection .media-library-item.media-library-item--grid:first-child, .ck-content .media-library-selection .view-id-newsitems_bootstrap_list .media-library-item.media-library-item--grid:first-child {
   margin-right: 15px;
 }
+.ck-content .menu--e-r a.dropdown-toggle, .ck-content .menu--fdm a.dropdown-toggle, .ck-content .menu--dpf a.dropdown-toggle, .ck-content .menu--kur a.dropdown-toggle, .ck-content .menu--ml a.dropdown-toggle, .ck-content .menu--3d a.dropdown-toggle, .ck-content .menu--analyse a.dropdown-toggle {
+  white-space: normal;
+}
 
 /*# sourceMappingURL=ck5style.css.map */

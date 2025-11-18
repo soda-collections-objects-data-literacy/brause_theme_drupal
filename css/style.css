@@ -13050,5 +13050,8 @@ figcation {
   width: 100%;
   height: 300px;
 }*/
+.menu--e-r a.dropdown-toggle, .menu--fdm a.dropdown-toggle, .menu--dpf a.dropdown-toggle, .menu--kur a.dropdown-toggle, .menu--ml a.dropdown-toggle, .menu--3d a.dropdown-toggle, .menu--analyse a.dropdown-toggle {
+  white-space: normal;
+}
 
 /*# sourceMappingURL=style.css.map */
