@@ -171,7 +171,7 @@ body a {
   box-sizing: border-box;
 }
 
-.field--name-field-externer-link, .field--name-field-ressourcen-upload {
+.field--name-field-externer-link {
   border: 2px solid $soda-orange;
   border-radius: 0px;
   border-style: solid;
@@ -181,14 +181,24 @@ body a {
   color: $soda-black;
   padding: 0.6em;
 }
-.field--name-field-externer-link a, .field--name-field-ressourcen-upload a {
+.field--name-field-externer-link a, .field--name-field-ressourcen-upload a, .fieldgroup-additional-ressources a {
   color: $soda-black;
   text-decoration: underline;
   word-break: break-all;
   word-wrap: break-word;
 }
-.field--name-field-externer-link a:hover, .field--name-field-ressourcen-upload a:hover {
-  font-weight: bold;;
+.field--name-field-externer-link a:hover, .field--name-field-ressourcen-upload a:hover, .fieldgroup-additional-ressources a:hover {
+  font-weight: bold;
+}
+
+.fieldgroup-additional-ressources {
+  border: 2px solid $soda-orange;
+  border-radius: 0px;
+  border-style: solid;
+  box-sizing: border-box;
+  margin: 10px 0px;
+  color: $soda-black;
+  padding: 0.6em;
 }
 
 .more-link{
