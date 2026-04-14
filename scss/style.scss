@@ -7,3 +7,88 @@
 
 // Include bootstrap.
 @import '../../../../themes/contrib/bootstrap5/scss/style';
+
+.field--name-body {
+    margin-top: 15px;
+  }
+
+.caption.caption-img {
+    margin-left: 15px;  // Platz auf der linken Seite
+    margin-right: 15px; // Platz auf der rechten Seite
+  }
+
+.footer-line {
+    display: flex;
+    align-items: center;
+    justify-content: center; // Zentriert den Inhalt
+    position: relative;
+    margin: 20px 0; // Abstand zum Footer
+  }
+  
+.line {
+    flex-grow: 1; // Linie dehnt sich nach links und rechts
+    height: 3px; // Höhe der Linie
+    background-color: black; // Farbe der Linie
+    margin: 0 55px; // Abstand zur Dot (40px für mehr Platz)
+    z-index: 1; // Sicherstellen, dass die Linie über dem Punkt ist
+  }
+  
+.dot {
+    width: 30px; // Durchmesser des Punkts
+    height: 30px; // Durchmesser des Punkts
+    background-color: $soda-orange; // Farbe des Punkts
+    border-radius: 50%; // Runde Form
+    position: absolute; // Positioniert den Punkt
+    left: 50%; // Zentriert den Punkt
+    transform: translateX(-50%); // Korrektur der Zentrierung
+    z-index: 0; // Sicherstellen, dass der Punkt über der Linie ist
+  }
+
+.breadcrumb {
+    display: flex;
+    justify-content: center; // Zentriert die Breadcrumbs horizontal
+    list-style: none; // Entfernt die Standardlisten-Markierungen, falls sie vorhanden sind
+    padding: 0;
+    margin: 20px 0; // Fügt optionalen Abstand über und unter den Breadcrumbs hinzu
+  }
+  
+.breadcrumb li {
+    margin: 5px 0; // Abstand zwischen den Breadcrumb-Elementen
+  }
+  
+.breadcrumb a {
+    color: inherit; // Vererbt die Haupttextfarbe der Webseite
+    text-decoration: none; // Entfernt die Unterstreichung
+  }
+  
+.breadcrumb a:hover {
+    text-decoration: underline; // Optional: Unterstreichung nur beim Hover
+  }
+
+  .views-view-responsive-grid__item-wrapper {
+    position: relative; // Ermöglicht die Positionierung des Kreises relativ zum Wrapper
+    display: inline-block;
+    padding: 13px; // Optional: Anpassung an den gewünschten Abstand
+  }
+  
+  .views-view-responsive-grid__item {
+    border: 2px solid black;
+    padding: 15px;
+    border-radius: 0px;
+    box-sizing: border-box;
+    margin: 0;
+    position: relative;
+    z-index: 1; // Der Rahmen bleibt über dem Kreis
+  }
+  
+  .views-view-responsive-grid__item-wrapper::before {
+    content: ""; 
+    position: absolute;
+    top: 5px; // Justiert die Position des Kreises, damit er genau auf der Ecke sitzt
+    right: 5px; // Justiert die Position des Kreises, damit er genau auf der Ecke sitzt
+    width: 20px;
+    height: 20px;
+    background-color: $soda-orange;
+    border-radius: 50%;
+    z-index: 0; // Kreis hinter dem Rahmen
+  }

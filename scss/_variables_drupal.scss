@@ -25,7 +25,7 @@ $table-striped-bg: #f9f9f9 !default;
 $body-bg: #fbfbf7;
 $font-family-sans-serif:      "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !default;
 
-$primary: #FFA933;
+
 
 // scss-docs-start border-radius-variables
 $border-radius:               .175rem !default;
@@ -34,3 +34,6 @@ $border-radius-lg:            .3rem !default;
 $border-radius-xl:            .75rem !default;
 $border-radius-xxl:           1.5rem !default;
 $border-radius-pill:          45rem !default;
+
+$soda-orange: #e68500;
+$primary: $soda-orange;
