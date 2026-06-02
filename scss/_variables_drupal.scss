@@ -44,3 +44,9 @@ $soda-black: #262626;
 $soda-mint: #D1F3E5;
 
 $primary: $soda-highlight-iv-dark;
+$bs-link-hover-color: $soda-highlight-iv;
+
+:root {
+  --bs-primary: $soda-highlight-iv-dark;
+  --bs-primary-hover: $soda-highlight-iv;
+}

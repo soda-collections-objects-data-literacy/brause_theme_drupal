@@ -34,6 +34,10 @@
     height: 300px;
   }*/
 }
+.ck-content :root {
+  --bs-primary: $soda-highlight-iv-dark;
+  --bs-primary-hover: $soda-highlight-iv;
+}
 .ck-content :root,
 .ck-content [data-bs-theme=light] {
   --bs-blue: #0d6efd;
