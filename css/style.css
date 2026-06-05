@@ -1,9 +1,4 @@
 @charset "UTF-8";
-:root {
-  --bs-primary: $soda-highlight-iv-dark;
-  --bs-primary-hover: $soda-highlight-iv;
-}
-
 /*!
  * Bootstrap  v5.3.8 (https://getbootstrap.com/)
  * Copyright 2011-2025 The Bootstrap Authors
@@ -101,8 +96,8 @@
   --bs-link-color: #3939ac;
   --bs-link-color-rgb: 57, 57, 172;
   --bs-link-decoration: underline;
-  --bs-link-hover-color: rgb(45.6, 45.6, 137.6);
-  --bs-link-hover-color-rgb: 46, 46, 138;
+  --bs-link-hover-color: #6666cc;
+  --bs-link-hover-color-rgb: 102, 102, 204;
   --bs-code-color: #d63384;
   --bs-highlight-color: #212529;
   --bs-highlight-bg: rgb(255, 242.6, 205.4);
@@ -11961,7 +11956,7 @@ textarea.form-control-lg {
   text-decoration: underline;
 }
 .ui-widget-content a:hover {
-  color: rgb(45.6, 45.6, 137.6);
+  color: #6666cc;
 }
 
 .ckeditor-buttons li .cke-icon-only {
@@ -12593,7 +12588,7 @@ tr.region-title td {
   text-decoration: underline;
 }
 .views-admin a:hover {
-  color: rgb(45.6, 45.6, 137.6);
+  color: #6666cc;
 }
 .views-admin .views-displays .tabs {
   list-style: none;
@@ -12610,7 +12605,7 @@ tr.region-title td {
   text-decoration: underline;
 }
 .views-admin .dropbutton .dropbutton-action .btn-primary:hover {
-  color: rgb(45.6, 45.6, 137.6);
+  color: #6666cc;
   text-decoration: none;
 }
 .views-admin .view-preview-form .form-item-view-args,

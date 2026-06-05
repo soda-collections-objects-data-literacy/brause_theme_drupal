@@ -34,10 +34,6 @@
     height: 300px;
   }*/
 }
-.ck-content :root {
-  --bs-primary: $soda-highlight-iv-dark;
-  --bs-primary-hover: $soda-highlight-iv;
-}
 .ck-content :root,
 .ck-content [data-bs-theme=light] {
   --bs-blue: #0d6efd;
@@ -130,8 +126,8 @@
   --bs-link-color: #3939ac;
   --bs-link-color-rgb: 57, 57, 172;
   --bs-link-decoration: underline;
-  --bs-link-hover-color: rgb(45.6, 45.6, 137.6);
-  --bs-link-hover-color-rgb: 46, 46, 138;
+  --bs-link-hover-color: #6666cc;
+  --bs-link-hover-color-rgb: 102, 102, 204;
   --bs-code-color: #d63384;
   --bs-highlight-color: #212529;
   --bs-highlight-bg: rgb(255, 242.6, 205.4);
@@ -11073,7 +11069,7 @@ a > .ck-content code {
   text-decoration: underline;
 }
 .ck-content .ui-widget-content a:hover {
-  color: rgb(45.6, 45.6, 137.6);
+  color: #6666cc;
 }
 .ck-content .ckeditor-buttons li .cke-icon-only {
   width: auto;
@@ -11641,7 +11637,7 @@ a > .ck-content code {
   text-decoration: underline;
 }
 .ck-content .views-admin a:hover {
-  color: rgb(45.6, 45.6, 137.6);
+  color: #6666cc;
 }
 .ck-content .views-admin .views-displays .tabs {
   list-style: none;
@@ -11658,7 +11654,7 @@ a > .ck-content code {
   text-decoration: underline;
 }
 .ck-content .views-admin .dropbutton .dropbutton-action .btn-primary:hover {
-  color: rgb(45.6, 45.6, 137.6);
+  color: #6666cc;
   text-decoration: none;
 }
 .ck-content .views-admin .view-preview-form .form-item-view-args,
